@@ -49,8 +49,8 @@ img { display: block; }
 header { position: sticky; z-index: 5; top: 0; background: #fff; box-shadow: 0 1px 0 #101f3012; }
 .bar, .tools, .brand, header summary, header nav { display: flex; align-items: center; }
 .bar { height: var(--bar); justify-content: space-between; gap: 22px; }
-.brand { font: 750 33px/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: -.055em; gap: 9px; }
-.brand img { width: 1.32em; height: auto; }
+.brand { width: 194px; min-height: 44px; }
+.brand img { display: block; width: 100%; height: auto; }
 .desktop { height: 100%; gap: clamp(24px, 3.2vw, 56px); }
 .desktop a {
   height: 100%; display: flex; align-items: center; position: relative;
@@ -161,6 +161,7 @@ h2 { font-size: clamp(31px, 2.5vw, 42px); letter-spacing: -.015em; line-height: 
 /* Contact */
 footer { background: #0a1929; color: #fff; }
 footer .split { padding-block: clamp(46px, 5vw, 80px); }
+.footer-brand { width: 152px; height: auto; filter: brightness(0) invert(1); }
 address { font-style: normal; font-size: 17px; }
 address div { display: flex; align-items: baseline; min-height: 45px; gap: 20px; position: relative; }
 address span { color: #adbdcd; min-width: 54px; font-size: 14px; }
@@ -188,7 +189,7 @@ address output:not(:empty) {
   .wrap { width: 90%; }
   .desktop { gap: 22px; }
   .desktop a { font-size: 14px; }
-  .brand { font-size: 29px; }
+  .brand { width: 174px; }
   .hero-image { object-position: 57% center; }
   .hero::before { background: linear-gradient(90deg, #041120a3 0%, #04112094 37%, #04112000 72%); }
   .intro { max-width: 49%; }
@@ -230,7 +231,7 @@ address output:not(:empty) {
   :root { --bar: 64px; --space: 46px; }
   .wrap { width: calc(100% - 44px); }
   .tools { gap: 16px; }
-  .brand { font-size: 27px; gap: 6px; }
+  .brand { width: 156px; }
   .tools .button { display: none; }
   .choices { right: -14px; }
   .eyebrow, .section-title span { font-size: 11px; letter-spacing: .13em; gap: 10px; }
@@ -272,7 +273,7 @@ address output:not(:empty) {
 }
 @media (max-width: 390px) {
   .wrap { width: calc(100% - 36px); }
-  .brand { font-size: 25px; }
+  .brand { width: min(43vw, 148px); }
   .tools { gap: 9px; }
   .language summary { gap: 5px; }
   .eyebrow { letter-spacing: .1em; font-size: 10px; }
